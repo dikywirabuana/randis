@@ -1,0 +1,1206 @@
+{
+  "tahunAnggaran": 2026,
+  "sumber": "RUP 2026 PEMELIHARAAN KENDARAAN",
+  "komponenPagu": [
+    "BBM",
+    "PKB",
+    "Pemeliharaan"
+  ],
+  "unitAnggaranMode": {
+    "r2_dinas": 4900000,
+    "r4_eselon": 36760000,
+    "r4_operasional": 36760000,
+    "motoris": 15655000,
+    "r6_operasional": 37110000
+  },
+  "groupAnggaran": {
+    "r2_dinas": 137200000,
+    "r4_eselon": 262740000,
+    "r4_operasional": 830080000,
+    "motoris": 48008000,
+    "r6_operasional": 148440000
+  },
+  "groupBbm": {
+    "r2_dinas": 71442000,
+    "r4_eselon": 106500000,
+    "r4_operasional": 330000000,
+    "motoris": 21384000,
+    "r6_operasional": 79200000
+  },
+  "totalAnggaran": 1426468000,
+  "totalBbm": 608526000,
+  "totalPkb": 93831100,
+  "totalPemeliharaan": 715049476,
+  "vehicles": [
+    {
+      "plat": "A 5981 Z",
+      "merk": "KAWASAKI",
+      "jenis": "KAWASAKI D'Tracker 150",
+      "tahun": 2015,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 175000,
+      "pemeliharaan": 2116281
+    },
+    {
+      "plat": "A 5982 Z",
+      "merk": "KAWASAKI",
+      "jenis": "KAWASAKI D'Tracker 150",
+      "tahun": 2015,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 175000,
+      "pemeliharaan": 2116281
+    },
+    {
+      "plat": "A 5983 Z",
+      "merk": "KAWASAKI",
+      "jenis": "KAWASAKI D'Tracker 150",
+      "tahun": 2015,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 175000,
+      "pemeliharaan": 2116281
+    },
+    {
+      "plat": "A 5984 Z",
+      "merk": "KAWASAKI",
+      "jenis": "KAWASAKI D'Tracker 150",
+      "tahun": 2015,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 175000,
+      "pemeliharaan": 2116281
+    },
+    {
+      "plat": "A 5985 Z",
+      "merk": "KAWASAKI",
+      "jenis": "KAWASAKI D'Tracker 150",
+      "tahun": 2015,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 175000,
+      "pemeliharaan": 2116281
+    },
+    {
+      "plat": "A 6240 Z",
+      "merk": "KAWASAKI",
+      "jenis": "KAWASAKI D'Tracker 150",
+      "tahun": 2016,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 275800,
+      "pemeliharaan": 2116281
+    },
+    {
+      "plat": "A 6242 Z",
+      "merk": "KAWASAKI",
+      "jenis": "KAWASAKI D'Tracker 150",
+      "tahun": 2016,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 275800,
+      "pemeliharaan": 2116281
+    },
+    {
+      "plat": "A 6243 Z",
+      "merk": "KAWASAKI",
+      "jenis": "KAWASAKI D'Tracker 150",
+      "tahun": 2016,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 275800,
+      "pemeliharaan": 2116281
+    },
+    {
+      "plat": "A 5992 Z",
+      "merk": "KAWASAKI",
+      "jenis": "KAWASAKI D'Tracker 150",
+      "tahun": 2015,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 208400,
+      "pemeliharaan": 2116281
+    },
+    {
+      "plat": "A 2732 A",
+      "merk": "KAWASAKI",
+      "jenis": "KAWASAKI KLX 150",
+      "tahun": 2013,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 146000,
+      "pemeliharaan": 2116281
+    },
+    {
+      "plat": "A 2733 A",
+      "merk": "KAWASAKI",
+      "jenis": "KAWASAKI KLX 150",
+      "tahun": 2013,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 146000,
+      "pemeliharaan": 2116281
+    },
+    {
+      "plat": "A 6227 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA Vario 150",
+      "tahun": 2016,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 135000,
+      "pemeliharaan": 1669605
+    },
+    {
+      "plat": "A 6228 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA Vario 150",
+      "tahun": 2016,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 135000,
+      "pemeliharaan": 1669605
+    },
+    {
+      "plat": "A 6229 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA Vario 150",
+      "tahun": 2016,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 135000,
+      "pemeliharaan": 1669605
+    },
+    {
+      "plat": "A 6244 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA Vario 150",
+      "tahun": 2016,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 135000,
+      "pemeliharaan": 1669605
+    },
+    {
+      "plat": "A 6230 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA Vario 150",
+      "tahun": 2016,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 135000,
+      "pemeliharaan": 1669605
+    },
+    {
+      "plat": "A 6231 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA Vario 150",
+      "tahun": 2016,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 135000,
+      "pemeliharaan": 1669605
+    },
+    {
+      "plat": "A 6232 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA Vario 150",
+      "tahun": 2016,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 135000,
+      "pemeliharaan": 1669605
+    },
+    {
+      "plat": "A 6233 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA Vario 150",
+      "tahun": 2016,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 135000,
+      "pemeliharaan": 1669605
+    },
+    {
+      "plat": "A 6234 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA Vario 150",
+      "tahun": 2016,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 135000,
+      "pemeliharaan": 1669605
+    },
+    {
+      "plat": "A 6236 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA Vario 150",
+      "tahun": 2016,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 135000,
+      "pemeliharaan": 1669605
+    },
+    {
+      "plat": "A 4284 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA VCX 150",
+      "tahun": 2019,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 220000,
+      "pemeliharaan": 1669605
+    },
+    {
+      "plat": "A 4285 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA VCX 150",
+      "tahun": 2019,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 220000,
+      "pemeliharaan": 1669605
+    },
+    {
+      "plat": "A 4288 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA VCX 150",
+      "tahun": 2019,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 220000,
+      "pemeliharaan": 1669605
+    },
+    {
+      "plat": "A 5977 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA Mega Pro",
+      "tahun": 2015,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 209400,
+      "pemeliharaan": 1669605
+    },
+    {
+      "plat": "A 6146 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA CB150R",
+      "tahun": 2016,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 196000,
+      "pemeliharaan": 1669605
+    },
+    {
+      "plat": "A 6143 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA CB150R",
+      "tahun": 2016,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 212000,
+      "pemeliharaan": 1669605
+    },
+    {
+      "plat": "A 6144 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA CB150R",
+      "tahun": 2016,
+      "kategori": "r2_dinas",
+      "kodeRekening": "5.1.02.03.02.0038",
+      "anggaran": 4900000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 27.0,
+        "biayaPerBulan": 364500,
+        "volumeBulan": 7.0,
+        "paguTahunan": 2551500
+      },
+      "pkb": 204000,
+      "pemeliharaan": 1669605
+    },
+    {
+      "plat": "A 1639",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA All New Fortuner 4x2, 2,4 VRZ A/T Diesel LUX VIN",
+      "tahun": 2016,
+      "kategori": "r4_eselon",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 42180000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1650000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 16500000
+      },
+      "pkb": 3200000,
+      "pemeliharaan": 22480000
+    },
+    {
+      "plat": "A 8324",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA All New HILUX Double Cabin V A/T Diesel VIN",
+      "tahun": 2016,
+      "kategori": "r4_eselon",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1650000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 16500000
+      },
+      "pkb": 3250000,
+      "pemeliharaan": 19657000
+    },
+    {
+      "plat": "A 1547",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA New Corolla ALTIS 1.8 V A/T",
+      "tahun": 2016,
+      "kategori": "r4_eselon",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1350000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 13500000
+      },
+      "pkb": 2800000,
+      "pemeliharaan": 19657000
+    },
+    {
+      "plat": "A 1502",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Rush S.A/T",
+      "tahun": 2015,
+      "kategori": "r4_eselon",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1350000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 13500000
+      },
+      "pkb": 1759000,
+      "pemeliharaan": 19657000
+    },
+    {
+      "plat": "A 1491",
+      "merk": "MITSUBISHI",
+      "jenis": "MITSUBISHI/Pajero",
+      "tahun": 2015,
+      "kategori": "r4_eselon",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1650000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 16500000
+      },
+      "pkb": 2926000,
+      "pemeliharaan": 18621000
+    },
+    {
+      "plat": "A 1399",
+      "merk": "MITSUBISHI",
+      "jenis": "MITSUBISHI/Pajero",
+      "tahun": 2014,
+      "kategori": "r4_eselon",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1650000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 16500000
+      },
+      "pkb": 2926000,
+      "pemeliharaan": 18621000
+    },
+    {
+      "plat": "A 1506",
+      "merk": "MITSUBISHI",
+      "jenis": "MITSUBISHI/Outlander M/T",
+      "tahun": 2015,
+      "kategori": "r4_eselon",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1350000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 13500000
+      },
+      "pkb": 2065000,
+      "pemeliharaan": 18621000
+    },
+    {
+      "plat": "A 1563",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA All New Fortuner 4X2 2.4 G M/T",
+      "tahun": 2016,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 39430000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1650000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 16500000
+      },
+      "pkb": 3200000,
+      "pemeliharaan": 21000000
+    },
+    {
+      "plat": "A 8318",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Hilux Double Cab",
+      "tahun": 2016,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 39430000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1650000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 16500000
+      },
+      "pkb": 3250000,
+      "pemeliharaan": 21000000
+    },
+    {
+      "plat": "A 8328",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Hilux Double Cab",
+      "tahun": 2016,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 39430000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1650000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 16500000
+      },
+      "pkb": 3250000,
+      "pemeliharaan": 21000000
+    },
+    {
+      "plat": "A 8341",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Hilux Double Cab",
+      "tahun": 2016,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 39430000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1650000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 16500000
+      },
+      "pkb": 3250000,
+      "pemeliharaan": 21000000
+    },
+    {
+      "plat": "A 8288",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Hilux Double Cab",
+      "tahun": 2015,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 39430000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1650000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 16500000
+      },
+      "pkb": 2926000,
+      "pemeliharaan": 21000000
+    },
+    {
+      "plat": "A 8289",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Hilux Double Cab",
+      "tahun": 2015,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 39430000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1650000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 16500000
+      },
+      "pkb": 2926000,
+      "pemeliharaan": 21000000
+    },
+    {
+      "plat": "A 8287",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Hilux Double Cab",
+      "tahun": 2015,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 39430000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1650000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 16500000
+      },
+      "pkb": 2926000,
+      "pemeliharaan": 21000000
+    },
+    {
+      "plat": "A 951",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Rush M/T",
+      "tahun": 2011,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1350000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 13500000
+      },
+      "pkb": 1675000,
+      "pemeliharaan": 19500000
+    },
+    {
+      "plat": "A 1025",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Rush A/T",
+      "tahun": 2011,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1350000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 13500000
+      },
+      "pkb": 1675000,
+      "pemeliharaan": 19993100
+    },
+    {
+      "plat": "A 1504",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Rush M/T",
+      "tahun": 2015,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1350000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 13500000
+      },
+      "pkb": 1350000,
+      "pemeliharaan": 19500000
+    },
+    {
+      "plat": "A 1170",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Rush M/T",
+      "tahun": 2012,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1350000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 13500000
+      },
+      "pkb": 1350000,
+      "pemeliharaan": 19500000
+    },
+    {
+      "plat": "A 1503",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Rush S.A/T",
+      "tahun": 2015,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1350000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 13500000
+      },
+      "pkb": 1759000,
+      "pemeliharaan": 20000000
+    },
+    {
+      "plat": "A 1171",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Rush S.M/T",
+      "tahun": 2015,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1350000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 13500000
+      },
+      "pkb": 1759000,
+      "pemeliharaan": 19500000
+    },
+    {
+      "plat": "A 506",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Rush A/T",
+      "tahun": 2012,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1350000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 13500000
+      },
+      "pkb": 1350000,
+      "pemeliharaan": 19500000
+    },
+    {
+      "plat": "A 1565",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Avanza Veloz A/T",
+      "tahun": 2016,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1350000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 13500000
+      },
+      "pkb": 2200000,
+      "pemeliharaan": 20000000
+    },
+    {
+      "plat": "A 1275",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Avanza A/T",
+      "tahun": 2013,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1350000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 13500000
+      },
+      "pkb": 1350600,
+      "pemeliharaan": 19500000
+    },
+    {
+      "plat": "A 7081",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / HIACE",
+      "tahun": 2015,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1650000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 16500000
+      },
+      "pkb": 3150000,
+      "pemeliharaan": 21000000
+    },
+    {
+      "plat": "A 8334",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Hilux Single Cab",
+      "tahun": 2016,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1650000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 16500000
+      },
+      "pkb": 2500000,
+      "pemeliharaan": 21000000
+    },
+    {
+      "plat": "8114",
+      "merk": "TOYOTA",
+      "jenis": "TOYOTA / Hilux Single Cab",
+      "tahun": 2011,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1350000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 13500000
+      },
+      "pkb": 1728500,
+      "pemeliharaan": 19500000
+    },
+    {
+      "plat": "A 8686",
+      "merk": "NISAN",
+      "jenis": "NISAN / Navara Double Cab",
+      "tahun": 2013,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 39430000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1650000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 16500000
+      },
+      "pkb": 3391500,
+      "pemeliharaan": 21000000
+    },
+    {
+      "plat": "A 85",
+      "merk": "HONDA",
+      "jenis": "HONDA C-RV A/T",
+      "tahun": 2011,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1350000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 13500000
+      },
+      "pkb": 2460300,
+      "pemeliharaan": 21000000
+    },
+    {
+      "plat": "A 7067",
+      "merk": "ISUZU",
+      "jenis": "ISUZU/Elf Micro Bus",
+      "tahun": 2014,
+      "kategori": "r4_operasional",
+      "kodeRekening": "5.1.02.03.02.0035",
+      "anggaran": 36760000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 100.0,
+        "biayaPerBulan": 1650000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 16500000
+      },
+      "pkb": 2160000,
+      "pemeliharaan": 21000000
+    },
+    {
+      "plat": "A 6225 Z",
+      "merk": "KAWASAKI",
+      "jenis": "KAWASAKI Versys 650",
+      "tahun": 2016,
+      "kategori": "motoris",
+      "kodeRekening": "5.1.02.03.02.0036",
+      "anggaran": 15655000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 36.0,
+        "biayaPerBulan": 486000,
+        "volumeBulan": 11.0,
+        "paguTahunan": 5346000
+      },
+      "pkb": 1185000,
+      "pemeliharaan": 9124000
+    },
+    {
+      "plat": "A 6226 Z",
+      "merk": "KAWASAKI",
+      "jenis": "KAWASAKI Versys 650",
+      "tahun": 2016,
+      "kategori": "motoris",
+      "kodeRekening": "5.1.02.03.02.0036",
+      "anggaran": 15655000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 36.0,
+        "biayaPerBulan": 486000,
+        "volumeBulan": 11.0,
+        "paguTahunan": 5346000
+      },
+      "pkb": 1185000,
+      "pemeliharaan": 9124000
+    },
+    {
+      "plat": "A 4338 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA CRF 250",
+      "tahun": 2019,
+      "kategori": "motoris",
+      "kodeRekening": "5.1.02.03.02.0036",
+      "anggaran": 8349000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 36.0,
+        "biayaPerBulan": 486000,
+        "volumeBulan": 11.0,
+        "paguTahunan": 5346000
+      },
+      "pkb": 650000,
+      "pemeliharaan": 2353000
+    },
+    {
+      "plat": "A 4332 Z",
+      "merk": "HONDA",
+      "jenis": "HONDA CRF 250",
+      "tahun": 2019,
+      "kategori": "motoris",
+      "kodeRekening": "5.1.02.03.02.0036",
+      "anggaran": 8349000,
+      "bbm": {
+        "hargaPerLiter": 13500,
+        "literPerBulan": 36.0,
+        "biayaPerBulan": 486000,
+        "volumeBulan": 11.0,
+        "paguTahunan": 5346000
+      },
+      "pkb": 650000,
+      "pemeliharaan": 2353000
+    },
+    {
+      "plat": "A 8242",
+      "merk": "HINO",
+      "jenis": "HINO / Mobil Cran",
+      "tahun": 2025,
+      "kategori": "r6_operasional",
+      "kodeRekening": "5.1.02.03.02.0040",
+      "anggaran": 37110000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 120.0,
+        "biayaPerBulan": 1980000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 19800000
+      },
+      "pkb": 2164000,
+      "pemeliharaan": 13656500
+    },
+    {
+      "plat": "A 8302",
+      "merk": "HINO",
+      "jenis": "HINO / Light Truck Sky",
+      "tahun": 2015,
+      "kategori": "r6_operasional",
+      "kodeRekening": "5.1.02.03.02.0040",
+      "anggaran": 37110000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 120.0,
+        "biayaPerBulan": 1980000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 19800000
+      },
+      "pkb": 2599000,
+      "pemeliharaan": 13656500
+    },
+    {
+      "plat": "A 8382",
+      "merk": "HINO",
+      "jenis": "HINO LIGHT TRUCK/Dalmas",
+      "tahun": 2018,
+      "kategori": "r6_operasional",
+      "kodeRekening": "5.1.02.03.02.0040",
+      "anggaran": 37110000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 120.0,
+        "biayaPerBulan": 1980000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 19800000
+      },
+      "pkb": 3285000,
+      "pemeliharaan": 13656500
+    },
+    {
+      "plat": "A 8397",
+      "merk": "HINO",
+      "jenis": "HINO/TRONTON (DEREK)",
+      "tahun": 2019,
+      "kategori": "r6_operasional",
+      "kodeRekening": "5.1.02.03.02.0040",
+      "anggaran": 37110000,
+      "bbm": {
+        "hargaPerLiter": 16500,
+        "literPerBulan": 120.0,
+        "biayaPerBulan": 1980000,
+        "volumeBulan": 10.0,
+        "paguTahunan": 19800000
+      },
+      "pkb": 6566000,
+      "pemeliharaan": 13656500
+    }
+  ]
+}

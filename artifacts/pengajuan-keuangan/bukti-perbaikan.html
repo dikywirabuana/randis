@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bukti Perbaikan — Monitoring Pemeliharaan Kendaraan Dishub Banten</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="toolbar">
+    <div class="meta">Halaman 2 · Bukti-bukti perbaikan &amp; lampiran</div>
+    <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+      <a href="surat-pengajuan.html">← Surat pengajuan</a>
+      <button type="button" onclick="window.print()">Cetak / PDF</button>
+    </div>
+  </div>
+
+  <div class="sheet-wrap">
+    <article class="sheet">
+      <header class="kop">
+        <img src="assets/logo-kemenhub.png" alt="Logo Kemenhub" />
+        <div class="kop-center">
+          <div class="gov">Pemerintah Provinsi Banten</div>
+          <div class="org">Dinas Perhubungan</div>
+          <div class="addr">
+            Lampiran Surat Pengajuan Pembayaran<br />
+            <strong id="no-surat-ref">INV/DISHUB/VIII/2026/014</strong>
+          </div>
+        </div>
+        <div style="width:68px;height:68px;border:1px solid #cbd5e1;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:8pt;text-align:center;color:#64748b;font-family:system-ui,sans-serif;padding:4px">
+          Logo<br />Provinsi
+        </div>
+      </header>
+
+      <h1 class="doc-title">Bukti-Bukti Perbaikan / Pengisian</h1>
+      <p class="para no-indent" style="text-indent:0;margin-top:0.35rem">
+        Berikut rincian per unit dan nota yang diajukan, termasuk uraian spare part / liter
+        serta slot lampiran bukti. Halaman ini mengikuti surat pengajuan nomor
+        <strong id="no-surat-body">—</strong>.
+      </p>
+
+      <div id="daftar-bukti"></div>
+
+      <div class="note" style="margin-top:1.25rem">
+        <strong>Catatan untuk Bagian Keuangan:</strong>
+        <ol>
+          <li>Nilai pada setiap nota harus sesuai kuitansi asli / foto lampiran.</li>
+          <li>Pembayaran memotong pagu komponen terkait (BBM / Pemeliharaan) pada unit bersangkutan.</li>
+          <li>Jika ada ketidaksesuaian, status pengajuan dapat dikembalikan untuk revisi.</li>
+        </ol>
+      </div>
+
+      <div class="footer-print">
+        Lampiran sistem Monitoring Pemeliharaan Kendaraan Dinas · Dinas Perhubungan Provinsi Banten ·
+        Dicetak <span id="printed-at"></span>
+      </div>
+
+      <div class="nav-next">
+        <a class="secondary" href="surat-pengajuan.html">← Kembali ke surat pengajuan</a>
+        <a class="secondary" href="index.html">Daftar batch</a>
+      </div>
+    </article>
+  </div>
+
+  <script src="data.js"></script>
+  <script>
+    function rp(n) {
+      return "Rp " + Number(n || 0).toLocaleString("id-ID");
+    }
+
+    const batch = window.PENGAJUAN_BATCH;
+    document.getElementById("no-surat-ref").textContent = batch.nomor;
+    document.getElementById("no-surat-body").textContent = batch.nomor;
+    document.getElementById("printed-at").textContent = new Date().toLocaleString("id-ID");
+
+    const root = document.getElementById("daftar-bukti");
+    batch.items.forEach((item, idx) => {
+      const box = document.createElement("section");
+      box.className = "bukti-unit";
+
+      const partsRows = (item.spareParts || [])
+        .map(
+          (p, i) => `
+          <tr>
+            <td class="c">${i + 1}</td>
+            <td>${p.name}</td>
+            <td class="c">${p.qty}</td>
+            <td class="c">${p.satuan}</td>
+            <td class="num">${rp(p.hargaSatuan)}</td>
+            <td class="num">${rp(p.jumlah)}</td>
+          </tr>`
+        )
+        .join("");
+
+      const bbmRow =
+        item.literBbm && item.literBbm > 0
+          ? `<p class="sub"><strong>BBM:</strong> ${item.literBbm} liter · ${item.jenisBbm || "—"} · ${item.bengkel || "SPBU"}</p>`
+          : "";
+
+      box.innerHTML = `
+        <h3>${idx + 1}. ${item.plat} — ${item.merk}</h3>
+        <div class="sub">
+          ${item.jenisServis} · Nota <strong>${item.nomorNota}</strong> · ${item.tanggal}
+          ${item.bengkel ? " · " + item.bengkel : ""} · Total <strong>${rp(item.biaya)}</strong>
+        </div>
+        ${bbmRow}
+        ${
+          item.spareParts && item.spareParts.length
+            ? `<table class="data">
+                <thead>
+                  <tr>
+                    <th style="width:32px">No</th>
+                    <th>Uraian spare part / jasa</th>
+                    <th>Vol</th>
+                    <th>Satuan</th>
+                    <th class="num">Harga satuan</th>
+                    <th class="num">Jumlah</th>
+                  </tr>
+                </thead>
+                <tbody>${partsRows}</tbody>
+              </table>`
+            : item.keterangan
+              ? `<p class="sub">${item.keterangan}</p>`
+              : ""
+        }
+        <div class="lampiran-grid">
+          <div class="lampiran">
+            <div>
+              <strong>Lampiran 1</strong>
+              Foto / salinan nota dinas
+              <div style="margin-top:0.35rem;font-size:8pt">${item.nomorNota}</div>
+            </div>
+          </div>
+          <div class="lampiran">
+            <div>
+              <strong>Lampiran 2</strong>
+              Kuitansi / bukti bayar bengkel atau SPBU
+            </div>
+          </div>
+          <div class="lampiran">
+            <div>
+              <strong>Lampiran 3</strong>
+              Foto kendaraan / hasil pekerjaan
+              <div style="margin-top:0.35rem;font-size:8pt">(opsional)</div>
+            </div>
+          </div>
+        </div>
+      `;
+      root.appendChild(box);
+    });
+  </script>
+</body>
+</html>

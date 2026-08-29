@@ -1,0 +1,1 @@
+import{n as e}from"./clsx-50yLgpRD.js";import{i as t,o as n}from"./attachment-picker-CHXRzTxJ.js";import{t as r}from"./badge-XBvrSov7.js";var i=e(),a={draft:`default`,diajukan:`warning`,diverifikasi:`info`,posted:`success`,ditolak:`danger`};function o({value:e}){let o=n(e);return(0,i.jsx)(r,{variant:a[o],children:t[o]})}export{o as t};

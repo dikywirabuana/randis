@@ -1,0 +1,573 @@
+[
+  {
+    "route": "/login",
+    "name": "login",
+    "status": 200,
+    "finalUrl": "http://127.0.0.1:8080/",
+    "headings": [
+      "Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+      "Dashboard Monitoring",
+      "Serapan anggaran"
+    ],
+    "bodySnippet": "DINAS PERHUBUNGAN PROVINSI BANTEN\n\nMonitoring Pemeliharaan Kendaraan\n\nDashboard\nDaftar Kendaraan\nTren Kerusakan\nPajak & STNK\nBBM\nPemeliharaan\nDashboard Pimpinan\nVerifikasi\nPengajuan Keuangan\nRedistribusi Pagu\nInput Servis\nNotifikasi\nManajemen\nRekap & Export\nSembunyikan menu\n\n© dwirabuana 2026\n\nPemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten\nTahun Anggaran 2026\nSinkron…\nD\ndiqwae\nSuper Admin\nKeluar\n\nDINAS PERHUBUNGAN PROVINSI BANTEN\n\nDashboard Monitoring\n\nMonitoring Pemeliharaan Kendaraan",
+    "errors": {
+      "console": [],
+      "page": [],
+      "requestFailed": [],
+      "consoleFiltered": [],
+      "pageFiltered": []
+    },
+    "notes": [
+      "redirected after login"
+    ],
+    "screenshot": "/workspace/screenshots/qa-full-login-after.png"
+  },
+  {
+    "route": "/",
+    "name": "dashboard",
+    "status": 200,
+    "finalUrl": "http://127.0.0.1:8080/",
+    "title": "Monitoring Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+    "headings": [
+      "Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+      "Dashboard Monitoring",
+      "Serapan anggaran"
+    ],
+    "keyText": {
+      "totalKendaraan": "TOTAL KENDARAAN 71 Unit",
+      "overBudget": "unit over",
+      "pagu": "TOTAL ANGGARAN Rp 1.426.274.202 Jumlah pagu BBM + PKB +",
+      "terpakai": "SUDAH DIGUNAKAN Rp 824.047.273 Jumlah terpakai di daftar & kartu unit SISA ANGGARAN Rp 602.226.929 Pagu − terpakai · sama den",
+      "sisa": "SISA ANGGARAN Rp 602.226.929 Pagu − terpakai · sama dengan sisa di daftar semua"
+    },
+    "bodyLen": 1770,
+    "bodySnippet": "DINAS PERHUBUNGAN PROVINSI BANTEN\n\nMonitoring Pemeliharaan Kendaraan\n\nDashboard\nDaftar Kendaraan\nTren Kerusakan\nPajak & STNK\nBBM\nPemeliharaan\nDashboard Pimpinan\nVerifikasi\nPengajuan Keuangan\nRedistribusi Pagu\nInput Servis\nNotifikasi\nManajemen\nRekap & Export\nSembunyikan menu\n\n© dwirabuana 2026\n\nPemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten\nTahun Anggaran 2026\nTersimpan\nD\ndiqwae\nSuper Admin\nKeluar\n\nDINAS PERHUBUNGAN PROVINSI BANTEN\n\nDashboard Monitoring\n\nMonitoring Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten · TA 2026 · 22/8/2026, 08.52.03\n\nCetak kartu armada\nPengajuan keuangan\nJatah per unit\nTerhubung otomatis ke Sheets resmi Dishub Banten · 23/8/2026, 22.08.43 · rev 1",
+    "brokenImgs": [],
+    "dialogs": [],
+    "overflowX": false,
+    "errors": {
+      "console": [],
+      "page": [],
+      "requestFailed": [],
+      "consoleFiltered": [],
+      "pageFiltered": []
+    },
+    "screenshot": "/workspace/screenshots/qa-full-dashboard.png",
+    "afterError": null,
+    "notes": [],
+    "inspect": {
+      "totalKendaraan": "71",
+      "overBudgetUnits": "6",
+      "pagu": "Rp 1.426.274.202",
+      "terpakai": "Rp 824.047.273",
+      "sisa": "Rp 602.226.929",
+      "uniquePlats": {
+        "count": 1,
+        "sample": [
+          "A\n\n1 uni"
+        ]
+      },
+      "overLine": "6 unit over pagu total · Rp 5.305.513"
+    }
+  },
+  {
+    "route": "/kendaraan",
+    "name": "kendaraan",
+    "status": 200,
+    "finalUrl": "http://127.0.0.1:8080/kendaraan",
+    "title": "Monitoring Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+    "headings": [
+      "Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+      "Daftar Kendaraan",
+      "Filter",
+      "Semua kelompok"
+    ],
+    "keyText": {
+      "heading": "Daftar Kendaraan"
+    },
+    "bodyLen": 13847,
+    "bodySnippet": "DINAS PERHUBUNGAN PROVINSI BANTEN\n\nMonitoring Pemeliharaan Kendaraan\n\nDashboard\nDaftar Kendaraan\nTren Kerusakan\nPajak & STNK\nBBM\nPemeliharaan\nDashboard Pimpinan\nVerifikasi\nPengajuan Keuangan\nRedistribusi Pagu\nInput Servis\nNotifikasi\nManajemen\nRekap & Export\nSembunyikan menu\n\n© dwirabuana 2026\n\nPemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten\nTahun Anggaran 2026\nTersimpan\nD\ndiqwae\nSuper Admin\nKeluar\n\nARMADA\n\nDaftar Kendaraan\n\nTotal armada sama dengan dashboard · pagu unit = BBM + PKB + pemeliharaan · 71 unit · pagu Rp 1.426.274.202 · terpakai Rp 824.047.273\n\nCetak kartu armada\nFilter\nSemua\nBelum Dipakai\nSebagian\nHabis\nOver Budget\nSemua71\nR2 Dinas34\nJabatan Eselon7\nOps. R422\nMotoris4\nO",
+    "brokenImgs": [],
+    "dialogs": [],
+    "overflowX": false,
+    "errors": {
+      "console": [],
+      "page": [],
+      "requestFailed": [],
+      "consoleFiltered": [],
+      "pageFiltered": []
+    },
+    "screenshot": "/workspace/screenshots/qa-full-kendaraan.png",
+    "afterError": null,
+    "notes": [],
+    "inspect": {
+      "tableRows": 71,
+      "platCount": 71,
+      "platsSample": [
+        "A 5981 Z",
+        "A 5982 Z",
+        "A 5983 Z",
+        "A 5984 Z",
+        "A 5985 Z",
+        "A 6240 Z",
+        "A 6242 Z",
+        "A 6243 Z",
+        "A 5992 Z",
+        "A 2732 A"
+      ],
+      "countHint": "71 unit",
+      "headingLines": [
+        "Monitoring Pemeliharaan Kendaraan",
+        "Daftar Kendaraan",
+        "Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+        "Daftar Kendaraan",
+        "Total armada sama dengan dashboard · pagu unit = BBM + PKB + pemeliharaan · 71 unit · pagu Rp 1.426.274.202 · terpakai Rp 824.047.273",
+        "71 unit",
+        "Total 71 unitBBM Rp 608,5 jt · PKB Rp 97,7 jt · Pelihara Rp 720,1 jt\tRp 1.426.274.202\tRp 824.047.273\tRp 602.226.929"
+      ]
+    }
+  },
+  {
+    "route": "/pemeliharaan",
+    "name": "pemeliharaan",
+    "status": 200,
+    "finalUrl": "http://127.0.0.1:8080/pemeliharaan",
+    "title": "Monitoring Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+    "headings": [
+      "Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+      "Monitoring Pemeliharaan",
+      "Progress pagu pemeliharaan armada",
+      "Nota pemeliharaan"
+    ],
+    "keyText": {
+      "heading": "Monitoring Pemeliharaan",
+      "revisi": "Revisi"
+    },
+    "bodyLen": 6408,
+    "bodySnippet": "DINAS PERHUBUNGAN PROVINSI BANTEN\n\nMonitoring Pemeliharaan Kendaraan\n\nDashboard\nDaftar Kendaraan\nTren Kerusakan\nPajak & STNK\nBBM\nPemeliharaan\nDashboard Pimpinan\nVerifikasi\nPengajuan Keuangan\nRedistribusi Pagu\nInput Servis\nNotifikasi\nManajemen\nRekap & Export\nSembunyikan menu\n\n© dwirabuana 2026\n\nPemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten\nTahun Anggaran 2026\nTersimpan\nD\ndiqwae\nSuper Admin\nKeluar\n\nKOMPONEN RUP · PEMELIHARAAN\n\nMonitoring Pemeliharaan\n\nServis, perbaikan, dan ganti part TA 2026. Salah input biaya atau spare part? Klik Revisi — form terbuka di halaman penuh, pagu menyesuaikan, dan data tetap tersimpan.\n\nPengajuan keuangan\nInput pemeliharaan\n\nPAGU PEMELIHARAAN\n\nRp 720.0",
+    "brokenImgs": [],
+    "dialogs": [],
+    "overflowX": false,
+    "errors": {
+      "console": [],
+      "page": [],
+      "requestFailed": [],
+      "consoleFiltered": [],
+      "pageFiltered": []
+    },
+    "screenshot": "/workspace/screenshots/qa-full-pemeliharaan.png",
+    "afterError": null,
+    "notes": [],
+    "inspect": {
+      "revisiCount": 40,
+      "revisiHrefs": [
+        "/input?usageId=svc-off-2026-08-04-r2-029",
+        "/input?usageId=svc-off-2026-08-04-op4-001",
+        "/input?usageId=svc-off-2026-08-04-op4-007",
+        "/input?usageId=svc-off-2026-08-04-op4-015",
+        "/input?usageId=svc-off-2026-08-04-op4-019"
+      ],
+      "firstTag": "A /input?usageId=svc-off-2026-08-04-r2-029",
+      "dialogCount": 0,
+      "mentionsHalamanPenuh": true,
+      "mentionsBukanJendela": true
+    }
+  },
+  {
+    "route": "/bbm",
+    "name": "bbm",
+    "status": 200,
+    "finalUrl": "http://127.0.0.1:8080/bbm",
+    "title": "Monitoring Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+    "headings": [
+      "Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+      "Monitoring BBM",
+      "Harga BBM / liter",
+      "Progress pagu BBM armada",
+      "Realisasi BBM per bulan · Jan–Agt 2026",
+      "Semua nota BBM",
+      "Pagu & realisasi per unit",
+      "Realisasi BBM per bulan",
+      "Pengisian terbaru"
+    ],
+    "keyText": {
+      "heading": "BBM"
+    },
+    "bodyLen": 20867,
+    "bodySnippet": "DINAS PERHUBUNGAN PROVINSI BANTEN\n\nMonitoring Pemeliharaan Kendaraan\n\nDashboard\nDaftar Kendaraan\nTren Kerusakan\nPajak & STNK\nBBM\nPemeliharaan\nDashboard Pimpinan\nVerifikasi\nPengajuan Keuangan\nRedistribusi Pagu\nInput Servis\nNotifikasi\nManajemen\nRekap & Export\nSembunyikan menu\n\n© dwirabuana 2026\n\nPemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten\nTahun Anggaran 2026\nTersimpan\nD\ndiqwae\nSuper Admin\nKeluar\n\nKOMPONEN RUP · BAHAN BAKAR\n\nMonitoring BBM\n\nJatah tahunan = harga/liter × liter/bulan × volume bulan, sesuai RUP TA 2026. Setiap pengisian mengurangi pagu BBM unit. Salah liter atau harga? Klik Revisi — form terbuka di halaman penuh.\n\nCatat Pengisian\nHarga BBM / liter\n\nPertamax, Dexlite, ",
+    "brokenImgs": [],
+    "dialogs": [],
+    "overflowX": false,
+    "errors": {
+      "console": [],
+      "page": [],
+      "requestFailed": [],
+      "consoleFiltered": [],
+      "pageFiltered": []
+    },
+    "screenshot": "/workspace/screenshots/qa-full-bbm.png",
+    "afterError": null,
+    "notes": []
+  },
+  {
+    "route": "/keuangan",
+    "name": "keuangan",
+    "status": 200,
+    "finalUrl": "http://127.0.0.1:8080/keuangan",
+    "title": "Monitoring Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+    "headings": [
+      "Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+      "Pengajuan Keuangan",
+      "Surat yang sudah dibuat",
+      "Buat pengajuan baru"
+    ],
+    "keyText": {
+      "heading": "Pengajuan Keuangan",
+      "picker": "Pilih nota",
+      "batches": "PENGAJUAN TERSIMPAN"
+    },
+    "bodyLen": 16281,
+    "bodySnippet": "DINAS PERHUBUNGAN PROVINSI BANTEN\n\nMonitoring Pemeliharaan Kendaraan\n\nDashboard\nDaftar Kendaraan\nTren Kerusakan\nPajak & STNK\nBBM\nPemeliharaan\nDashboard Pimpinan\nVerifikasi\nPengajuan Keuangan\nRedistribusi Pagu\nInput Servis\nNotifikasi\nManajemen\nRekap & Export\nSembunyikan menu\n\n© dwirabuana 2026\n\nPemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten\nTahun Anggaran 2026\nTersimpan\nD\ndiqwae\nSuper Admin\nKeluar\n\nBAGIAN KEUANGAN\n\nPengajuan Keuangan\n\nPilih nota pemeliharaan / BBM, lalu buat surat pengajuan. Halaman pertama memuat daftar unit yang diajukan; halaman berikutnya bukti perbaikan dan lampiran nota.\n\nPENGAJUAN TERSIMPAN\n\n2\n\n2 draft · 0 sudah diajukan\n\nNOTA SIAP DIAJUKAN\n\n108\n\nPemeliharaan",
+    "brokenImgs": [],
+    "dialogs": [],
+    "overflowX": false,
+    "errors": {
+      "console": [],
+      "page": [],
+      "requestFailed": [],
+      "consoleFiltered": [],
+      "pageFiltered": []
+    },
+    "screenshot": "/workspace/screenshots/qa-full-keuangan.png",
+    "afterError": null,
+    "notes": [],
+    "inspect": {
+      "bukaSuratLinks": 2,
+      "buatSuratButtons": 1,
+      "notaRows": 108,
+      "hasPicker": true,
+      "hasExistingBatches": true,
+      "pengajuanTersimpan": "2"
+    }
+  },
+  {
+    "route": "/notifikasi",
+    "name": "notifikasi",
+    "status": 200,
+    "finalUrl": "http://127.0.0.1:8080/notifikasi",
+    "title": "Monitoring Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+    "headings": [
+      "Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+      "Notifikasi",
+      "Penginputan terakhir",
+      "Daftarkan email login",
+      "Persetujuan user Google baru",
+      "Semua pengguna & peran",
+      "Jejak audit",
+      "Kotak masuk"
+    ],
+    "keyText": {
+      "superAdmin": "Super Admin",
+      "disetujui": null,
+      "legend": "Pimpinan"
+    },
+    "bodyLen": 4745,
+    "bodySnippet": "DINAS PERHUBUNGAN PROVINSI BANTEN\n\nMonitoring Pemeliharaan Kendaraan\n\nDashboard\nDaftar Kendaraan\nTren Kerusakan\nPajak & STNK\nBBM\nPemeliharaan\nDashboard Pimpinan\nVerifikasi\nPengajuan Keuangan\nRedistribusi Pagu\nInput Servis\nNotifikasi\nManajemen\nRekap & Export\nSembunyikan menu\n\n© dwirabuana 2026\n\nPemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten\nTahun Anggaran 2026\nTersimpan\nD\ndiqwae\nSuper Admin\nKeluar\n\nAKSES\n\nNotifikasi\n\nPenginputan terakhir, akses user, dan notifikasi sistem\n\nMuat ulang\nTandai semua dibaca\nPenginputan terakhir\n\n625 catatan di perangkat · 20 terbaru\n\nInput baru →\n\nA 5981 Z · Isi BBM Pertamax\n\n22 Agu 2026 · ND-2026-QA-REVISI · BBM · direvisi\n\nRp 61.500\nRevisi\n\nA 6146 Z ·",
+    "brokenImgs": [],
+    "dialogs": [],
+    "overflowX": false,
+    "errors": {
+      "console": [
+        "In HTML, %s cannot be a descendant of <%s>.\nThis will cause a hydration error.%s <div> p \n\n  ...\n    <SafeFragment fallback={null}>\n      <CatchBoundary getResetKey={function getResetKey} errorComponent={function AppErrorComponent} ...>\n        <CatchBoundaryImpl getResetKey={function getResetKey} onCatch={function onCatch}>\n          <SafeFragment fallback={function fallback}>\n            <MatchInnerImpl matchId=\"/notifikas...\">\n              <Lazy>\n                <NotifikasiPage>\n                  <div className=\"mx-auto ma...\">\n                    <div>\n                    <RecentInputsCard>\n                    <Card className=\"border-acc...\">\n                      <div className=\"rounded-[v...\">\n                        <CardHeader>\n                        <CardContent className=\"space-y-4\">\n                          <div className=\"p-5 pt-2 s...\">\n                            <form>\n                            <div className=\"rounded-[v...\">\n                              <div className=\"flex flex-...\">\n                                <div className=\"min-w-0\">\n>                                 <p className=\"text-sm font-medium truncate\">\n                                    <Badge variant=\"info\" className=\"ml-2 align...\">\n>                                     <div\n>                                       className=\"inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-me...\"\n>                                     >\n                                  ...\n                              ...\n                    ...\n",
+        "<%s> cannot contain a nested %s.\nSee this log for the ancestor stack trace. p <div>"
+      ],
+      "page": [],
+      "requestFailed": [],
+      "consoleFiltered": [
+        "In HTML, %s cannot be a descendant of <%s>.\nThis will cause a hydration error.%s <div> p \n\n  ...\n    <SafeFragment fallback={null}>\n      <CatchBoundary getResetKey={function getResetKey} errorComponent={function AppErrorComponent} ...>\n        <CatchBoundaryImpl getResetKey={function getResetKey} onCatch={function onCatch}>\n          <SafeFragment fallback={function fallback}>\n            <MatchInnerImpl matchId=\"/notifikas...\">\n              <Lazy>\n                <NotifikasiPage>\n                  <div className=\"mx-auto ma...\">\n                    <div>\n                    <RecentInputsCard>\n                    <Card className=\"border-acc...\">\n                      <div className=\"rounded-[v...\">\n                        <CardHeader>\n                        <CardContent className=\"space-y-4\">\n                          <div className=\"p-5 pt-2 s...\">\n                            <form>\n                            <div className=\"rounded-[v...\">\n                              <div className=\"flex flex-...\">\n                                <div className=\"min-w-0\">\n>                                 <p className=\"text-sm font-medium truncate\">\n                                    <Badge variant=\"info\" className=\"ml-2 align...\">\n>                                     <div\n>                                       className=\"inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-me...\"\n>                                     >\n                                  ...\n                              ...\n                    ...\n",
+        "<%s> cannot contain a nested %s.\nSee this log for the ancestor stack trace. p <div>"
+      ],
+      "pageFiltered": []
+    },
+    "screenshot": "/workspace/screenshots/qa-full-notifikasi.png",
+    "afterError": null,
+    "notes": [],
+    "inspect": {
+      "hasSuperAdmin": true,
+      "hasDisetujui": true,
+      "roleLegendHits": [
+        "Super Admin",
+        "Admin Armada",
+        "Operator",
+        "Verifikator",
+        "Pimpinan",
+        "Auditor",
+        "Viewer"
+      ]
+    }
+  },
+  {
+    "route": "/input",
+    "name": "input",
+    "status": 200,
+    "finalUrl": "http://127.0.0.1:8080/input",
+    "title": "Monitoring Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+    "headings": [
+      "Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+      "Input Pemakaian",
+      "Form catatan",
+      "Revisi atau hapus catatan BBM & pemeliharaan",
+      "Hapus semua pengisian"
+    ],
+    "keyText": {
+      "heading": "Pemeliharaan"
+    },
+    "bodyLen": 8794,
+    "bodySnippet": "DINAS PERHUBUNGAN PROVINSI BANTEN\n\nMonitoring Pemeliharaan Kendaraan\n\nDashboard\nDaftar Kendaraan\nTren Kerusakan\nPajak & STNK\nBBM\nPemeliharaan\nDashboard Pimpinan\nVerifikasi\nPengajuan Keuangan\nRedistribusi Pagu\nInput Servis\nNotifikasi\nManajemen\nRekap & Export\nSembunyikan menu\n\n© dwirabuana 2026\n\nPemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten\nTahun Anggaran 2026\nTersimpan\nD\ndiqwae\nSuper Admin\nKeluar\n\nTRANSAKSI\n\nInput Pemakaian\n\nCatat servis, perbaikan, ganti part, BBM, dan pajak per unit. Data yang sudah tersimpan dikoreksi lewat tombol Revisi — membuka halaman ini.\n\nForm catatan\n\nData tersimpan di riwayat unit dan mengurangi sisa anggaran\n\nKendaraan\nPilih plat / merk...\nA 1025 — TOYO",
+    "brokenImgs": [],
+    "dialogs": [],
+    "overflowX": false,
+    "errors": {
+      "console": [],
+      "page": [],
+      "requestFailed": [],
+      "consoleFiltered": [],
+      "pageFiltered": []
+    },
+    "screenshot": "/workspace/screenshots/qa-full-input.png",
+    "afterError": null,
+    "notes": []
+  },
+  {
+    "route": "/pajak-stnk",
+    "name": "pajak-stnk",
+    "status": 200,
+    "finalUrl": "http://127.0.0.1:8080/pajak-stnk",
+    "title": "Monitoring Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+    "headings": [
+      "Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+      "Pajak Tahunan & STNK 5 Tahunan",
+      "Jadwal & Status Pembayaran"
+    ],
+    "keyText": {
+      "heading": "Pajak"
+    },
+    "bodyLen": 15917,
+    "bodySnippet": "DINAS PERHUBUNGAN PROVINSI BANTEN\n\nMonitoring Pemeliharaan Kendaraan\n\nDashboard\nDaftar Kendaraan\nTren Kerusakan\nPajak & STNK\nBBM\nPemeliharaan\nDashboard Pimpinan\nVerifikasi\nPengajuan Keuangan\nRedistribusi Pagu\nInput Servis\nNotifikasi\nManajemen\nRekap & Export\nSembunyikan menu\n\n© dwirabuana 2026\n\nPemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten\nTahun Anggaran 2026\nTersimpan\nD\ndiqwae\nSuper Admin\nKeluar\n\nLEMBAR KONTROL PAJAK\n\nPajak Tahunan & STNK 5 Tahunan\n\nData diimpor dari lembar kontrol pajak Dishub Provinsi Banten. Jatuh tempo dihitung dari masa berlaku pajak (hari/bulan). Realisasi PKB Excel (21 unit) adalah data sudah bayar. Yang memotong pagu hanya pokok unit yang ada di armada (Rp",
+    "brokenImgs": [],
+    "dialogs": [],
+    "overflowX": false,
+    "errors": {
+      "console": [],
+      "page": [],
+      "requestFailed": [],
+      "consoleFiltered": [],
+      "pageFiltered": []
+    },
+    "screenshot": "/workspace/screenshots/qa-full-pajak-stnk.png",
+    "afterError": null,
+    "notes": []
+  },
+  {
+    "route": "/verifikasi",
+    "name": "verifikasi",
+    "status": 200,
+    "finalUrl": "http://127.0.0.1:8080/verifikasi",
+    "title": "Monitoring Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+    "headings": [
+      "Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+      "Verifikasi & Posting",
+      "0 transaksi"
+    ],
+    "keyText": {
+      "heading": "Verifikasi"
+    },
+    "bodyLen": 734,
+    "bodySnippet": "DINAS PERHUBUNGAN PROVINSI BANTEN\n\nMonitoring Pemeliharaan Kendaraan\n\nDashboard\nDaftar Kendaraan\nTren Kerusakan\nPajak & STNK\nBBM\nPemeliharaan\nDashboard Pimpinan\nVerifikasi\nPengajuan Keuangan\nRedistribusi Pagu\nInput Servis\nNotifikasi\nManajemen\nRekap & Export\nSembunyikan menu\n\n© dwirabuana 2026\n\nPemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten\nTahun Anggaran 2026\nTersimpan\nD\ndiqwae\nSuper Admin\nKeluar\n\nWORKFLOW\n\nVerifikasi & Posting\n\nDraft → Diajukan → Diverifikasi → Posted. Hanya status Posted yang memotong pagu.\n\nAntrian\nDiajukan\nDiverifikasi\nDraft\nDitolak\nPosted\n0 transaksi\n\nPeran Anda: Super Admin\n\nTidak ada transaksi di tab ini.\n\nData perangkat ini yang terbaru\n625 catatan penginpu",
+    "brokenImgs": [],
+    "dialogs": [],
+    "overflowX": false,
+    "errors": {
+      "console": [],
+      "page": [],
+      "requestFailed": [],
+      "consoleFiltered": [],
+      "pageFiltered": []
+    },
+    "screenshot": "/workspace/screenshots/qa-full-verifikasi.png",
+    "afterError": null,
+    "notes": []
+  },
+  {
+    "route": "/rekap",
+    "name": "rekap",
+    "status": 200,
+    "finalUrl": "http://127.0.0.1:8080/rekap",
+    "title": "Monitoring Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+    "headings": [
+      "Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+      "Rekap & Export",
+      "Google Sheets resmi",
+      "Revisi atau hapus catatan BBM & pemeliharaan",
+      "Hapus semua pengisian",
+      "Rekap servis resmi TA 2026",
+      "Cadangan file (manual)",
+      "Anggaran per Kelompok Aset",
+      "Grafik Pemakaian Bulanan",
+      "Rekap per Kategori"
+    ],
+    "keyText": {
+      "heading": "Rekap"
+    },
+    "bodyLen": 27679,
+    "bodySnippet": "DINAS PERHUBUNGAN PROVINSI BANTEN\n\nMonitoring Pemeliharaan Kendaraan\n\nDashboard\nDaftar Kendaraan\nTren Kerusakan\nPajak & STNK\nBBM\nPemeliharaan\nDashboard Pimpinan\nVerifikasi\nPengajuan Keuangan\nRedistribusi Pagu\nInput Servis\nNotifikasi\nManajemen\nRekap & Export\nSembunyikan menu\n\n© dwirabuana 2026\n\nPemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten\nTahun Anggaran 2026\nTersimpan\nD\ndiqwae\nSuper Admin\nKeluar\n\nLAPORAN\n\nRekap & Export\n\nRingkasan agregat, grafik bulanan, unduhan laporan, dan cadangan Google Drive\n\nExcel lengkap\nExport Excel\nExcel Pemakaian\nExport PDF\nPrint\nGoogle Sheets resmi\n\nSemua akun otomatis terhubung ke spreadsheet dinas. Hanya admin yang boleh mengirim/ubah data di Sheets.",
+    "brokenImgs": [],
+    "dialogs": [],
+    "overflowX": false,
+    "errors": {
+      "console": [],
+      "page": [],
+      "requestFailed": [],
+      "consoleFiltered": [],
+      "pageFiltered": []
+    },
+    "screenshot": "/workspace/screenshots/qa-full-rekap.png",
+    "afterError": null,
+    "notes": []
+  },
+  {
+    "route": "/manajemen",
+    "name": "manajemen",
+    "status": 200,
+    "finalUrl": "http://127.0.0.1:8080/manajemen",
+    "title": "Monitoring Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+    "headings": [
+      "Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+      "Manajemen Kendaraan",
+      "Jatah pemeliharaan per unit",
+      "Daftar Master"
+    ],
+    "keyText": {
+      "heading": "Kendaraan"
+    },
+    "bodyLen": 9628,
+    "bodySnippet": "DINAS PERHUBUNGAN PROVINSI BANTEN\n\nMonitoring Pemeliharaan Kendaraan\n\nDashboard\nDaftar Kendaraan\nTren Kerusakan\nPajak & STNK\nBBM\nPemeliharaan\nDashboard Pimpinan\nVerifikasi\nPengajuan Keuangan\nRedistribusi Pagu\nInput Servis\nNotifikasi\nManajemen\nRekap & Export\nSembunyikan menu\n\n© dwirabuana 2026\n\nPemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten\nTahun Anggaran 2026\nTersimpan\nD\ndiqwae\nSuper Admin\nKeluar\n\nMASTER DATA\n\nManajemen Kendaraan\n\nTambah, ubah, atau hapus data armada · 71 unit\n\nPulihkan Data Awal 2026\nTambah Kendaraan\nJatah pemeliharaan per unit\n\nHanya mengubah pagu pemeliharaan. Pagu BBM tetap dari harga × liter × bulan, PKB tetap dari pajak unit. Total unit = BBM + PKB + pemeliha",
+    "brokenImgs": [],
+    "dialogs": [],
+    "overflowX": false,
+    "errors": {
+      "console": [],
+      "page": [],
+      "requestFailed": [],
+      "consoleFiltered": [],
+      "pageFiltered": []
+    },
+    "screenshot": "/workspace/screenshots/qa-full-manajemen.png",
+    "afterError": null,
+    "notes": []
+  },
+  {
+    "route": "/keuangan#flow",
+    "name": "keuangan-flow",
+    "steps": [],
+    "existingBatches": 2,
+    "surat": {
+      "url": "http://127.0.0.1:8080/keuangan/inv-mt48hcq9-oo27k",
+      "headings": [
+        "Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+        "Surat Pengajuan ke Bagian Keuangan",
+        "Bukti Perbaikan & Lampiran Nota"
+      ],
+      "plats": [
+        "A 1275 TOY",
+        "A 1 RP",
+        "A 1563 TOY",
+        "A 1565 TOY",
+        "A 8318 TOY",
+        "A 4 RP"
+      ],
+      "hasPlats": true,
+      "snippet": "DINAS PERHUBUNGAN PROVINSI BANTEN\n\nMonitoring Pemeliharaan Kendaraan\n\nDashboard\nDaftar Kendaraan\nTren Kerusakan\nPajak & STNK\nBBM\nPemeliharaan\nDashboard Pimpinan\nVerifikasi\nPengajuan Keuangan\nRedistribusi Pagu\nInput Servis\nNotifikasi\nManajemen\nRekap & Export\nSembunyikan menu\n\n© dwirabuana 2026\n\nPemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten\nTahun Anggaran 2026\nTersimpan\nD\ndiqwae\nSuper Admin\nKeluar\nDaftar pengajuan\nCetak surat + bukti\nHalaman berikutnya\nTandai sudah diajukan\n\nDINAS PERHU"
+    },
+    "bukti": {
+      "url": "http://127.0.0.1:8080/keuangan/inv-mt48hcq9-oo27k/bukti",
+      "headings": [
+        "Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+        "Bukti Perbaikan & Lampiran Nota"
+      ],
+      "spare": {
+        "ths": [
+          "URAIAN",
+          "VOL",
+          "SAT",
+          "HARGA",
+          "JUMLAH",
+          "URAIAN",
+          "VOL",
+          "SAT",
+          "HARGA",
+          "JUMLAH",
+          "URAIAN",
+          "VOL",
+          "SAT",
+          "HARGA",
+          "JUMLAH",
+          "URAIAN",
+          "VOL",
+          "SAT",
+          "HARGA",
+          "JUMLAH"
+        ],
+        "hasSpare": false,
+        "tables": 4,
+        "textHasSpare": false
+      },
+      "snippet": "DINAS PERHUBUNGAN PROVINSI BANTEN\n\nMonitoring Pemeliharaan Kendaraan\n\nDashboard\nDaftar Kendaraan\nTren Kerusakan\nPajak & STNK\nBBM\nPemeliharaan\nDashboard Pimpinan\nVerifikasi\nPengajuan Keuangan\nRedistribusi Pagu\nInput Servis\nNotifikasi\nManajemen\nRekap & Export\nSembunyikan menu\n\n© dwirabuana 2026\n\nPemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten\nTahun Anggaran 2026\nTersimpan\nD\ndiqwae\nSuper Admin\nKeluar\nKembali ke surat\nCetak bukti perbaikan\n\nDINAS PERHUBUNGAN PROVINSI BANTEN\n\nBukti Perbaikan"
+    },
+    "errors": {
+      "console": [],
+      "page": [],
+      "requestFailed": [],
+      "consoleFiltered": [],
+      "pageFiltered": []
+    }
+  },
+  {
+    "route": "/#reload",
+    "name": "dashboard-reload",
+    "before": 71,
+    "after": 71,
+    "dropped": false,
+    "errors": {
+      "console": [],
+      "page": [],
+      "requestFailed": [],
+      "consoleFiltered": [],
+      "pageFiltered": []
+    },
+    "screenshot": "/workspace/screenshots/qa-full-dashboard-reload.png"
+  },
+  {
+    "route": "/#mobile-390x844",
+    "name": "dashboard-mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "overflow": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "delta": 0,
+      "overflowing": []
+    },
+    "errors": {
+      "console": [],
+      "page": [],
+      "requestFailed": [],
+      "consoleFiltered": [],
+      "pageFiltered": []
+    },
+    "screenshot": "/workspace/screenshots/qa-full-dashboard-mobile.png"
+  }
+]

@@ -1,0 +1,1 @@
+import{n as e}from"./clsx-50yLgpRD.js";import{o as t}from"./types-DDa-mwwI.js";import{t as n}from"./badge-XBvrSov7.js";var r=e(),i={belum:`default`,sebagian:`warning`,habis:`danger`,over:`danger`};function a({status:e}){return(0,r.jsx)(n,{variant:i[e],children:t[e]})}export{a as t};

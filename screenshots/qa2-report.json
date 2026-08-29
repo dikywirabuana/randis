@@ -1,0 +1,223 @@
+{
+  "time": "2026-08-23T22:20:32.635Z",
+  "bugs": [
+    {
+      "where": "surat",
+      "issue": "plat unit tidak tertera"
+    }
+  ],
+  "pages": [
+    {
+      "route": "/",
+      "inspect": {
+        "units": "71",
+        "pagu": "Rp 1.426.274.202",
+        "terpakai": "Rp 823.985.773",
+        "sisa": "Rp 602.288.429",
+        "over": "6",
+        "superAdmin": true,
+        "copyright": true,
+        "persist": true,
+        "qaLeftover": false
+      },
+      "errs": {
+        "console": [],
+        "page": [],
+        "hydration": []
+      }
+    },
+    {
+      "route": "/kendaraan",
+      "status": 200,
+      "heading": "Daftar Kendaraan",
+      "qaLeftover": false,
+      "errs": {
+        "console": [],
+        "page": [],
+        "hydration": []
+      }
+    },
+    {
+      "route": "/pemeliharaan",
+      "status": 200,
+      "heading": "Monitoring Pemeliharaan",
+      "qaLeftover": false,
+      "errs": {
+        "console": [],
+        "page": [],
+        "hydration": []
+      },
+      "revisiLinks": {
+        "count": 40,
+        "hrefSample": [
+          "/input?usageId=svc-off-2026-08-04-r2-029",
+          "/input?usageId=svc-off-2026-08-04-op4-001",
+          "/input?usageId=svc-off-2026-08-04-op4-007"
+        ],
+        "dialogs": 0
+      }
+    },
+    {
+      "route": "/bbm",
+      "status": 200,
+      "heading": "Monitoring BBM",
+      "qaLeftover": false,
+      "errs": {
+        "console": [],
+        "page": [],
+        "hydration": []
+      },
+      "dex": true
+    },
+    {
+      "route": "/keuangan",
+      "status": 200,
+      "heading": "Pengajuan Keuangan",
+      "qaLeftover": false,
+      "errs": {
+        "console": [],
+        "page": [],
+        "hydration": []
+      },
+      "keuangan": {
+        "picker": true,
+        "batches": false,
+        "bukaSurat": 3
+      }
+    },
+    {
+      "route": "/notifikasi",
+      "status": 200,
+      "heading": "Notifikasi",
+      "qaLeftover": false,
+      "errs": {
+        "console": [],
+        "page": [],
+        "hydration": []
+      },
+      "notifikasi": {
+        "superAdmin": true,
+        "disetujui": true,
+        "legend": true,
+        "leftover": false
+      }
+    },
+    {
+      "route": "/input",
+      "status": 200,
+      "heading": "Input Pemakaian",
+      "qaLeftover": false,
+      "errs": {
+        "console": [],
+        "page": [],
+        "hydration": []
+      }
+    },
+    {
+      "route": "/pajak-stnk",
+      "status": 200,
+      "heading": "Pajak Tahunan & STNK 5 Tahunan",
+      "qaLeftover": false,
+      "errs": {
+        "console": [],
+        "page": [],
+        "hydration": []
+      }
+    },
+    {
+      "route": "/verifikasi",
+      "status": 200,
+      "heading": "Verifikasi & Posting",
+      "qaLeftover": false,
+      "errs": {
+        "console": [],
+        "page": [],
+        "hydration": []
+      }
+    },
+    {
+      "route": "/rekap",
+      "status": 200,
+      "heading": "Rekap & Export",
+      "qaLeftover": false,
+      "errs": {
+        "console": [],
+        "page": [],
+        "hydration": []
+      }
+    },
+    {
+      "route": "/manajemen",
+      "status": 200,
+      "heading": "Manajemen Kendaraan",
+      "qaLeftover": false,
+      "errs": {
+        "console": [],
+        "page": [],
+        "hydration": []
+      }
+    },
+    {
+      "route": "/analisis",
+      "status": 200,
+      "heading": "Analisis Tren Kerusakan per Unit",
+      "qaLeftover": false,
+      "errs": {
+        "console": [],
+        "page": [],
+        "hydration": []
+      }
+    },
+    {
+      "route": "/pimpinan",
+      "status": 200,
+      "heading": "Dashboard Pimpinan",
+      "qaLeftover": false,
+      "errs": {
+        "console": [],
+        "page": [],
+        "hydration": []
+      }
+    },
+    {
+      "route": "/subsidi",
+      "status": 200,
+      "heading": "Redistribusi Sisa Pagu",
+      "qaLeftover": false,
+      "errs": {
+        "console": [],
+        "page": [],
+        "hydration": []
+      }
+    },
+    {
+      "route": "surat",
+      "url": "http://127.0.0.1:8080/keuangan/inv-mt48hcq9-oo27k",
+      "heading": true,
+      "plats": [],
+      "nextLink": 1
+    },
+    {
+      "route": "bukti",
+      "url": "http://127.0.0.1:8080/keuangan/inv-mt48hcq9-oo27k/bukti",
+      "heading": true,
+      "spare": true
+    },
+    {
+      "route": "mobile",
+      "overflow": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "overflow": false
+      }
+    },
+    {
+      "route": "reload",
+      "afterReload": {
+        "units": "71",
+        "terpakai": "Rp 823.985.773",
+        "leftover": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,722 @@
+[
+  {
+    "group": "r2_dinas",
+    "merk": "KAWASAKI D'Tracker 150",
+    "tahun": 2015,
+    "plat": "A 5981 Z",
+    "bbm": 2551500,
+    "pkb": 175000,
+    "pemeliharaan": 2116281,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "KAWASAKI D'Tracker 150",
+    "tahun": 2015,
+    "plat": "A 5982 Z",
+    "bbm": 2551500,
+    "pkb": 175000,
+    "pemeliharaan": 2116281,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "KAWASAKI D'Tracker 150",
+    "tahun": 2015,
+    "plat": "A 5983 Z",
+    "bbm": 2551500,
+    "pkb": 175000,
+    "pemeliharaan": 2116281,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "KAWASAKI D'Tracker 150",
+    "tahun": 2015,
+    "plat": "A 5984 Z",
+    "bbm": 2551500,
+    "pkb": 175000,
+    "pemeliharaan": 2116281,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "KAWASAKI D'Tracker 150",
+    "tahun": 2015,
+    "plat": "A 5985 Z",
+    "bbm": 2551500,
+    "pkb": 175000,
+    "pemeliharaan": 2116281,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "KAWASAKI D'Tracker 150",
+    "tahun": 2016,
+    "plat": "A 6240 Z",
+    "bbm": 2551500,
+    "pkb": 275800,
+    "pemeliharaan": 2116281,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "KAWASAKI D'Tracker 150",
+    "tahun": 2016,
+    "plat": "A 6242 Z",
+    "bbm": 2551500,
+    "pkb": 275800,
+    "pemeliharaan": 2116281,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "KAWASAKI D'Tracker 150",
+    "tahun": 2016,
+    "plat": "A 6243 Z",
+    "bbm": 2551500,
+    "pkb": 275800,
+    "pemeliharaan": 2116281,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "KAWASAKI D'Tracker 150",
+    "tahun": 2015,
+    "plat": "A 5992 Z",
+    "bbm": 2551500,
+    "pkb": 208400,
+    "pemeliharaan": 2116281,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "KAWASAKI KLX 150",
+    "tahun": 2013,
+    "plat": "A 2732 A",
+    "bbm": 2551500,
+    "pkb": 146000,
+    "pemeliharaan": 2116281,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "KAWASAKI KLX 150",
+    "tahun": 2013,
+    "plat": "A 2733 A",
+    "bbm": 2551500,
+    "pkb": 146000,
+    "pemeliharaan": 2116281,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "KAWASAKI D'Tracker 150",
+    "tahun": 2015,
+    "plat": "A 5990 Z",
+    "bbm": 0,
+    "pkb": 175800,
+    "pemeliharaan": 0,
+    "pagu": 0
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "KAWASAKI KLX 150",
+    "tahun": 2013,
+    "plat": "A 2731 A",
+    "bbm": 0,
+    "pkb": 175800,
+    "pemeliharaan": 0,
+    "pagu": 0
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA Vario 150",
+    "tahun": 2016,
+    "plat": "A 6227 Z",
+    "bbm": 2551500,
+    "pkb": 135000,
+    "pemeliharaan": 1669605,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA Vario 150",
+    "tahun": 2016,
+    "plat": "A 6228 Z",
+    "bbm": 2551500,
+    "pkb": 135000,
+    "pemeliharaan": 1669605,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA Vario 150",
+    "tahun": 2016,
+    "plat": "A 6229 Z",
+    "bbm": 2551500,
+    "pkb": 135000,
+    "pemeliharaan": 1669605,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA Vario 150",
+    "tahun": 2016,
+    "plat": "A 6244 Z",
+    "bbm": 2551500,
+    "pkb": 135000,
+    "pemeliharaan": 1669605,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA Vario 150",
+    "tahun": 2016,
+    "plat": "A 6230 Z",
+    "bbm": 2551500,
+    "pkb": 135000,
+    "pemeliharaan": 1669605,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA Vario 150",
+    "tahun": 2016,
+    "plat": "A 6231 Z",
+    "bbm": 2551500,
+    "pkb": 135000,
+    "pemeliharaan": 1669605,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA Vario 150",
+    "tahun": 2016,
+    "plat": "A 6232 Z",
+    "bbm": 2551500,
+    "pkb": 135000,
+    "pemeliharaan": 1669605,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA Vario 150",
+    "tahun": 2016,
+    "plat": "A 6233 Z",
+    "bbm": 2551500,
+    "pkb": 135000,
+    "pemeliharaan": 1669605,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA Vario 150",
+    "tahun": 2016,
+    "plat": "A 6234 Z",
+    "bbm": 2551500,
+    "pkb": 135000,
+    "pemeliharaan": 1669605,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA Vario 150",
+    "tahun": 2016,
+    "plat": "A 6236 Z",
+    "bbm": 2551500,
+    "pkb": 135000,
+    "pemeliharaan": 1669605,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA VCX 150",
+    "tahun": 2019,
+    "plat": "A 4284 Z",
+    "bbm": 2551500,
+    "pkb": 220000,
+    "pemeliharaan": 1669605,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA VCX 150",
+    "tahun": 2019,
+    "plat": "A 4285 Z",
+    "bbm": 2551500,
+    "pkb": 220000,
+    "pemeliharaan": 1669605,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA VCX 150",
+    "tahun": 2019,
+    "plat": "A 4288 Z",
+    "bbm": 2551500,
+    "pkb": 220000,
+    "pemeliharaan": 1669605,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA Mega Pro",
+    "tahun": 2015,
+    "plat": "A 5977 Z",
+    "bbm": 2551500,
+    "pkb": 209400,
+    "pemeliharaan": 1669605,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA CB150R",
+    "tahun": 2016,
+    "plat": "A 6146 Z",
+    "bbm": 2551500,
+    "pkb": 196000,
+    "pemeliharaan": 1669605,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA CB150R",
+    "tahun": 2016,
+    "plat": "A 6143 Z",
+    "bbm": 2551500,
+    "pkb": 212000,
+    "pemeliharaan": 1669605,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA CB150R",
+    "tahun": 2016,
+    "plat": "A 6144 Z",
+    "bbm": 2551500,
+    "pkb": 204000,
+    "pemeliharaan": 1669605,
+    "pagu": 4900000
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA CB150R",
+    "tahun": 2016,
+    "plat": "A 6145 Z",
+    "bbm": 0,
+    "pkb": 300000,
+    "pemeliharaan": 1669605,
+    "pagu": 0
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA Mega Pro",
+    "tahun": 2015,
+    "plat": "A 5961 Z",
+    "bbm": 0,
+    "pkb": 180000,
+    "pemeliharaan": 1669605,
+    "pagu": 0
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "HONDA Revo",
+    "tahun": 2011,
+    "plat": "A 2938 A",
+    "bbm": 0,
+    "pkb": 121000,
+    "pemeliharaan": 1669605,
+    "pagu": 0
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "YAMAHA FJR 1300AP",
+    "tahun": 2014,
+    "plat": "A 6222 Z",
+    "bbm": 0,
+    "pkb": 1550000,
+    "pemeliharaan": 0,
+    "pagu": 0
+  },
+  {
+    "group": "r2_dinas",
+    "merk": "YAMAHA FJR 1300AP",
+    "tahun": 2014,
+    "plat": "A 6223 Z",
+    "bbm": 0,
+    "pkb": 1550000,
+    "pemeliharaan": 0,
+    "pagu": 0
+  },
+  {
+    "group": "r4_eselon",
+    "merk": "TOYOTA All New Fortuner 4x2, 2,4 VRZ A/T Diesel LUX VIN",
+    "tahun": 2016,
+    "plat": "A 1639",
+    "bbm": 16500000,
+    "pkb": 3200000,
+    "pemeliharaan": 22480000,
+    "pagu": 42180000
+  },
+  {
+    "group": "r4_eselon",
+    "merk": "TOYOTA All New HILUX Double Cabin V A/T Diesel VIN",
+    "tahun": 2016,
+    "plat": "A 8324",
+    "bbm": 16500000,
+    "pkb": 3250000,
+    "pemeliharaan": 19657000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_eselon",
+    "merk": "TOYOTA New Corolla ALTIS 1.8 V A/T",
+    "tahun": 2016,
+    "plat": "A 1547",
+    "bbm": 13500000,
+    "pkb": 2800000,
+    "pemeliharaan": 19657000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_eselon",
+    "merk": "TOYOTA / Rush S.A/T",
+    "tahun": 2015,
+    "plat": "A 1502",
+    "bbm": 13500000,
+    "pkb": 1759000,
+    "pemeliharaan": 19657000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_eselon",
+    "merk": "MITSUBISHI/Pajero",
+    "tahun": 2015,
+    "plat": "A 1491",
+    "bbm": 16500000,
+    "pkb": 2926000,
+    "pemeliharaan": 18621000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_eselon",
+    "merk": "MITSUBISHI/Pajero",
+    "tahun": 2014,
+    "plat": "A 1399",
+    "bbm": 16500000,
+    "pkb": 2926000,
+    "pemeliharaan": 18621000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_eselon",
+    "merk": "MITSUBISHI/Outlander M/T",
+    "tahun": 2015,
+    "plat": "A 1506",
+    "bbm": 13500000,
+    "pkb": 2065000,
+    "pemeliharaan": 18621000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA All New Fortuner 4X2 2.4 G M/T",
+    "tahun": 2016,
+    "plat": "A 1563",
+    "bbm": 16500000,
+    "pkb": 3200000,
+    "pemeliharaan": 21000000,
+    "pagu": 39430000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / Hilux Double Cab",
+    "tahun": 2016,
+    "plat": "A 8318",
+    "bbm": 16500000,
+    "pkb": 3250000,
+    "pemeliharaan": 21000000,
+    "pagu": 39430000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / Hilux Double Cab",
+    "tahun": 2016,
+    "plat": "A 8328",
+    "bbm": 16500000,
+    "pkb": 3250000,
+    "pemeliharaan": 21000000,
+    "pagu": 39430000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / Hilux Double Cab",
+    "tahun": 2016,
+    "plat": "A 8341",
+    "bbm": 16500000,
+    "pkb": 3250000,
+    "pemeliharaan": 21000000,
+    "pagu": 39430000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / Hilux Double Cab",
+    "tahun": 2015,
+    "plat": "A 8288",
+    "bbm": 16500000,
+    "pkb": 2926000,
+    "pemeliharaan": 21000000,
+    "pagu": 39430000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / Hilux Double Cab",
+    "tahun": 2015,
+    "plat": "A 8289",
+    "bbm": 16500000,
+    "pkb": 2926000,
+    "pemeliharaan": 21000000,
+    "pagu": 39430000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / Hilux Double Cab",
+    "tahun": 2015,
+    "plat": "A 8287",
+    "bbm": 16500000,
+    "pkb": 2926000,
+    "pemeliharaan": 21000000,
+    "pagu": 39430000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / Rush M/T",
+    "tahun": 2011,
+    "plat": "A 951",
+    "bbm": 13500000,
+    "pkb": 1675000,
+    "pemeliharaan": 19500000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / Rush A/T",
+    "tahun": 2011,
+    "plat": "A 1025",
+    "bbm": 13500000,
+    "pkb": 1675000,
+    "pemeliharaan": 19993100,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / Rush M/T",
+    "tahun": 2015,
+    "plat": "A 1504",
+    "bbm": 13500000,
+    "pkb": 1350000,
+    "pemeliharaan": 19500000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / Rush M/T",
+    "tahun": 2012,
+    "plat": "A 1170",
+    "bbm": 13500000,
+    "pkb": 1350000,
+    "pemeliharaan": 19500000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / Rush S.A/T",
+    "tahun": 2015,
+    "plat": "A 1503",
+    "bbm": 13500000,
+    "pkb": 1759000,
+    "pemeliharaan": 20000000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / Rush S.M/T",
+    "tahun": 2015,
+    "plat": "A 1171",
+    "bbm": 13500000,
+    "pkb": 1759000,
+    "pemeliharaan": 19500000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / Rush A/T",
+    "tahun": 2012,
+    "plat": "A 506",
+    "bbm": 13500000,
+    "pkb": 1350000,
+    "pemeliharaan": 19500000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / Avanza Veloz A/T",
+    "tahun": 2016,
+    "plat": "A 1565",
+    "bbm": 13500000,
+    "pkb": 2200000,
+    "pemeliharaan": 20000000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / Avanza A/T",
+    "tahun": 2013,
+    "plat": "A 1275",
+    "bbm": 13500000,
+    "pkb": 1350600,
+    "pemeliharaan": 19500000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / HIACE",
+    "tahun": 2015,
+    "plat": "A 7081",
+    "bbm": 16500000,
+    "pkb": 3150000,
+    "pemeliharaan": 21000000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / Hilux Single Cab",
+    "tahun": 2016,
+    "plat": "A 8334",
+    "bbm": 16500000,
+    "pkb": 2500000,
+    "pemeliharaan": 21000000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "TOYOTA / Hilux Single Cab",
+    "tahun": 2011,
+    "plat": "8114",
+    "bbm": 13500000,
+    "pkb": 1728500,
+    "pemeliharaan": 19500000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "NISAN / Navara Double Cab",
+    "tahun": 2013,
+    "plat": "A 8686",
+    "bbm": 16500000,
+    "pkb": 3391500,
+    "pemeliharaan": 21000000,
+    "pagu": 39430000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "HONDA C-RV A/T",
+    "tahun": 2011,
+    "plat": "A 85",
+    "bbm": 13500000,
+    "pkb": 2460300,
+    "pemeliharaan": 21000000,
+    "pagu": 36760000
+  },
+  {
+    "group": "r4_operasional",
+    "merk": "ISUZU/Elf Micro Bus",
+    "tahun": 2014,
+    "plat": "A 7067",
+    "bbm": 16500000,
+    "pkb": 2160000,
+    "pemeliharaan": 21000000,
+    "pagu": 36760000
+  },
+  {
+    "group": "motoris",
+    "merk": "KAWASAKI Versys 650",
+    "tahun": 2016,
+    "plat": "A 6225 Z",
+    "bbm": 5346000,
+    "pkb": 1185000,
+    "pemeliharaan": 9124000,
+    "pagu": 15655000
+  },
+  {
+    "group": "motoris",
+    "merk": "KAWASAKI Versys 650",
+    "tahun": 2016,
+    "plat": "A 6226 Z",
+    "bbm": 5346000,
+    "pkb": 1185000,
+    "pemeliharaan": 9124000,
+    "pagu": 15655000
+  },
+  {
+    "group": "motoris",
+    "merk": "HONDA CRF 250",
+    "tahun": 2019,
+    "plat": "A 4338 Z",
+    "bbm": 5346000,
+    "pkb": 650000,
+    "pemeliharaan": 2353000,
+    "pagu": 8349000
+  },
+  {
+    "group": "motoris",
+    "merk": "HONDA CRF 250",
+    "tahun": 2019,
+    "plat": "A 4332 Z",
+    "bbm": 5346000,
+    "pkb": 650000,
+    "pemeliharaan": 2353000,
+    "pagu": 8349000
+  },
+  {
+    "group": "r6_operasional",
+    "merk": "HINO / Mobil Cran",
+    "tahun": 2025,
+    "plat": "A 8242",
+    "bbm": 19800000,
+    "pkb": 2164000,
+    "pemeliharaan": 13656500,
+    "pagu": 37110000
+  },
+  {
+    "group": "r6_operasional",
+    "merk": "HINO / Light Truck Sky",
+    "tahun": 2015,
+    "plat": "A 8302",
+    "bbm": 19800000,
+    "pkb": 2599000,
+    "pemeliharaan": 13656500,
+    "pagu": 37110000
+  },
+  {
+    "group": "r6_operasional",
+    "merk": "HINO LIGHT TRUCK/Dalmas",
+    "tahun": 2018,
+    "plat": "A 8382",
+    "bbm": 19800000,
+    "pkb": 3285000,
+    "pemeliharaan": 13656500,
+    "pagu": 37110000
+  },
+  {
+    "group": "r6_operasional",
+    "merk": "HINO/TRONTON (DEREK)",
+    "tahun": 2019,
+    "plat": "A 8397",
+    "bbm": 19800000,
+    "pkb": 6566000,
+    "pemeliharaan": 13656500,
+    "pagu": 37110000
+  }
+]

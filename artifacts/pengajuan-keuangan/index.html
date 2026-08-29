@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pengajuan ke Keuangan — Dishub Banten</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    .hero {
+      max-width: 720px;
+      margin: 2rem auto;
+      background: #fff;
+      border-radius: 12px;
+      padding: 1.5rem 1.75rem;
+      box-shadow: 0 8px 30px rgba(15,23,42,0.1);
+    }
+    .hero h1 { margin: 0 0 0.35rem; font-size: 1.35rem; }
+    .hero p { color: #475569; margin: 0 0 1rem; line-height: 1.5; }
+    .steps { display: grid; gap: 0.75rem; margin: 1rem 0 1.25rem; }
+    .step {
+      display: grid;
+      grid-template-columns: 36px 1fr auto;
+      gap: 0.75rem;
+      align-items: center;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+    }
+    .step .n {
+      width: 36px; height: 36px; border-radius: 999px;
+      background: #0d7377; color: #fff; display: flex; align-items: center; justify-content: center;
+      font-weight: 700;
+    }
+    .step a {
+      background: #0d7377; color: #fff; text-decoration: none;
+      padding: 0.45rem 0.75rem; border-radius: 8px; font-size: 0.875rem; font-weight: 600;
+      white-space: nowrap;
+    }
+    .sum {
+      background: #f8fafc; border-radius: 8px; padding: 0.85rem 1rem; font-size: 0.9rem;
+    }
+    .sum strong { color: #0f172a; }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div class="meta">Alur pengajuan ke Bagian Keuangan</div>
+  </div>
+
+  <div class="hero">
+    <h1>Pengajuan Pembayaran ke Keuangan</h1>
+    <p>
+      Alur dua halaman: <strong>surat pengajuan</strong> (daftar unit yang diajukan),
+      lalu <strong>bukti perbaikan</strong> (rincian spare part / BBM + slot lampiran).
+    </p>
+
+    <div class="sum" id="ringkas">Memuat batch contoh…</div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="n">1</div>
+        <div>
+          <strong>Surat pengajuan</strong><br />
+          <span style="color:#64748b;font-size:0.875rem">Kop surat, daftar unit, total nilai, tanda tangan</span>
+        </div>
+        <a href="surat-pengajuan.html">Buka</a>
+      </div>
+      <div class="step">
+        <div class="n">2</div>
+        <div>
+          <strong>Bukti perbaikan</strong><br />
+          <span style="color:#64748b;font-size:0.875rem">Rincian per nota, spare part, slot foto bukti</span>
+        </div>
+        <a href="bukti-perbaikan.html">Buka</a>
+      </div>
+    </div>
+
+    <p style="font-size:0.85rem;color:#64748b;margin:0">
+      Data di bawah ini contoh batch. Di aplikasi penuh, batch diisi dari nota berstatus
+      <em>diverifikasi / diajukan</em> yang dipilih operator.
+    </p>
+  </div>
+
+  <script src="data.js"></script>
+  <script>
+    const b = window.PENGAJUAN_BATCH;
+    const total = b.items.reduce((s, x) => s + x.biaya, 0);
+    const units = new Set(b.items.map((x) => x.plat)).size;
+    document.getElementById("ringkas").innerHTML = `
+      <strong>${b.nomor}</strong> · ${b.tanggal}<br />
+      ${units} unit · ${b.items.length} nota ·
+      <strong>Rp ${total.toLocaleString("id-ID")}</strong> · status ${b.status}
+    `;
+  </script>
+</body>
+</html>

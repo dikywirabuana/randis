@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Surat Pengajuan — Monitoring Pemeliharaan Kendaraan Dishub Banten</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="toolbar">
+    <div class="meta">Halaman 1 · Surat Pengajuan ke Keuangan</div>
+    <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+      <button type="button" onclick="window.print()">Cetak / PDF</button>
+      <a class="primary" href="bukti-perbaikan.html">Lanjut → Bukti Perbaikan</a>
+    </div>
+  </div>
+
+  <div class="sheet-wrap">
+    <article class="sheet" id="surat">
+      <header class="kop">
+        <img src="assets/logo-kemenhub.png" alt="Logo Kemenhub" />
+        <div class="kop-center">
+          <div class="gov">Pemerintah Provinsi Banten</div>
+          <div class="org">Dinas Perhubungan</div>
+          <div class="addr">
+            Jl. Syech Nawawi Al-Bantani No. 1, Palima — Serang<br />
+            Telp. (0254) 200456 · email: dishub@bantenprov.go.id
+          </div>
+        </div>
+        <div style="width:68px;height:68px;border:1px solid #cbd5e1;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:8pt;text-align:center;color:#64748b;font-family:system-ui,sans-serif;padding:4px">
+          Logo<br />Provinsi
+        </div>
+      </header>
+
+      <h1 class="doc-title">Surat Pengajuan Pembayaran</h1>
+      <div class="doc-no">Nomor: <strong id="no-surat">INV/DISHUB/VIII/2026/014</strong></div>
+
+      <div class="meta-grid">
+        <div class="k">Kepada</div><div class="s">:</div>
+        <div>Kepala Bagian Keuangan<br />Dinas Perhubungan Provinsi Banten</div>
+        <div class="k">Dari</div><div class="s">:</div>
+        <div>Pengelola Armada / Operator Pemeliharaan</div>
+        <div class="k">Perihal</div><div class="s">:</div>
+        <div>Pengajuan pembayaran biaya pemeliharaan &amp; BBM kendaraan dinas</div>
+        <div class="k">Tanggal</div><div class="s">:</div>
+        <div id="tgl-surat">22 Agustus 2026</div>
+        <div class="k">Status</div><div class="s">:</div>
+        <div><span class="badge">DIAJUKAN</span></div>
+      </div>
+
+      <p class="para">
+        Dengan hormat, bersama ini kami sampaikan pengajuan pembayaran atas biaya
+        pemeliharaan / perbaikan dan/atau pengisian BBM kendaraan dinas pada
+        Dinas Perhubungan Provinsi Banten Tahun Anggaran 2026, dengan rekapitulasi
+        unit dan nilai sebagai berikut.
+      </p>
+
+      <table class="data" id="tabel-unit">
+        <thead>
+          <tr>
+            <th style="width:36px">No</th>
+            <th>Plat</th>
+            <th>Merk / Jenis</th>
+            <th>Jenis Pekerjaan</th>
+            <th>No. Nota</th>
+            <th class="num">Nilai (Rp)</th>
+          </tr>
+        </thead>
+        <tbody id="rows-unit">
+          <!-- diisi JS -->
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="5" class="c">Jumlah yang diajukan</td>
+            <td class="num" id="total-aju">Rp 0</td>
+          </tr>
+        </tfoot>
+      </table>
+
+      <p class="para no-indent"><strong>Ringkasan:</strong></p>
+      <div class="meta-grid" style="margin-top:0.25rem">
+        <div class="k">Jumlah unit</div><div class="s">:</div><div id="jml-unit">0 unit</div>
+        <div class="k">Jumlah nota</div><div class="s">:</div><div id="jml-nota">0 nota</div>
+        <div class="k">Komponen</div><div class="s">:</div><div id="komponen">Pemeliharaan &amp; BBM</div>
+        <div class="k">Sumber dana</div><div class="s">:</div><div>Pagu RUP TA 2026 — Pemeliharaan / BBM kendaraan dinas</div>
+      </div>
+
+      <div class="note">
+        <strong>Kelengkapan yang dilampirkan pada halaman berikutnya:</strong>
+        <ol>
+          <li>Rincian spare part / liter BBM per nota</li>
+          <li>Salinan / foto nota dinas &amp; kuitansi bengkel/SPBU</li>
+          <li>Dokumentasi pendukung perbaikan (jika ada)</li>
+        </ol>
+      </div>
+
+      <p class="para">
+        Demikian surat pengajuan ini kami sampaikan. Atas perhatian dan kerja samanya
+        diucapkan terima kasih.
+      </p>
+
+      <div class="ttd-grid">
+        <div class="ttd">
+          <div class="jabatan">Mengetahui,<br />Kepala Bidang terkait</div>
+          <div class="space"></div>
+          <div class="name">( ................................ )</div>
+          <div class="nip">NIP. ........................</div>
+        </div>
+        <div class="ttd">
+          <div class="jabatan">Serang, <span id="tgl-ttd">22 Agustus 2026</span><br />Pengaju</div>
+          <div class="space"></div>
+          <div class="name">( Admin Armada )</div>
+          <div class="nip">NIP. / ID pengguna sistem</div>
+        </div>
+      </div>
+
+      <div class="footer-print">
+        Dokumen ini dihasilkan dari sistem Monitoring Pemeliharaan Kendaraan Dinas —
+        Dinas Perhubungan Provinsi Banten · No. batch <span id="batch-id">INV/DISHUB/VIII/2026/014</span>
+      </div>
+
+      <div class="nav-next">
+        <a class="secondary" href="index.html">← Daftar batch</a>
+        <a href="bukti-perbaikan.html">Halaman berikutnya: Bukti perbaikan →</a>
+      </div>
+    </article>
+  </div>
+
+  <script src="data.js"></script>
+  <script>
+    function rp(n) {
+      return "Rp " + Number(n || 0).toLocaleString("id-ID");
+    }
+
+    const batch = window.PENGAJUAN_BATCH;
+    document.getElementById("no-surat").textContent = batch.nomor;
+    document.getElementById("batch-id").textContent = batch.nomor;
+    document.getElementById("tgl-surat").textContent = batch.tanggal;
+    document.getElementById("tgl-ttd").textContent = batch.tanggal;
+
+    const tbody = document.getElementById("rows-unit");
+    let total = 0;
+    batch.items.forEach((row, i) => {
+      total += row.biaya;
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td class="c">${i + 1}</td>
+        <td><strong>${row.plat}</strong></td>
+        <td>${row.merk}</td>
+        <td>${row.jenisServis}</td>
+        <td>${row.nomorNota}</td>
+        <td class="num">${rp(row.biaya)}</td>
+      `;
+      tbody.appendChild(tr);
+    });
+
+    document.getElementById("total-aju").textContent = rp(total);
+    const unitSet = new Set(batch.items.map((x) => x.plat));
+    document.getElementById("jml-unit").textContent = unitSet.size + " unit";
+    document.getElementById("jml-nota").textContent = batch.items.length + " nota";
+    document.getElementById("komponen").textContent = batch.komponen;
+  </script>
+</body>
+</html>

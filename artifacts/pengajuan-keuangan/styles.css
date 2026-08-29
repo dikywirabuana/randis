@@ -1,0 +1,278 @@
+/* Surat pengajuan & bukti perbaikan — Dishub Banten */
+:root {
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #cbd5e1;
+  --accent: #0d7377;
+  --accent-soft: #e6f4f4;
+  --paper: #ffffff;
+  --danger: #b91c1c;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Times New Roman", Times, "Noto Serif", serif;
+  color: var(--ink);
+  background: #e2e8f0;
+  line-height: 1.45;
+}
+
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.65rem 1rem;
+  background: #0f172a;
+  color: #fff;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 0.875rem;
+}
+.toolbar a, .toolbar button {
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid rgba(255,255,255,0.35);
+  background: transparent;
+  border-radius: 6px;
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+  font: inherit;
+}
+.toolbar a:hover, .toolbar button:hover { background: rgba(255,255,255,0.12); }
+.toolbar .primary {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.toolbar .meta { opacity: 0.85; }
+
+.sheet-wrap {
+  max-width: 210mm;
+  margin: 1.25rem auto 2rem;
+  padding: 0 0.75rem;
+}
+
+.sheet {
+  background: var(--paper);
+  padding: 18mm 16mm 16mm;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.12);
+  min-height: 297mm;
+}
+
+/* Kop surat */
+.kop {
+  display: grid;
+  grid-template-columns: 72px 1fr 72px;
+  gap: 0.75rem;
+  align-items: center;
+  border-bottom: 3px double var(--ink);
+  padding-bottom: 0.65rem;
+  margin-bottom: 1rem;
+}
+.kop img {
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+}
+.kop-center { text-align: center; }
+.kop-center .gov {
+  font-size: 12pt;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.kop-center .org {
+  font-size: 14pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-top: 0.1rem;
+}
+.kop-center .addr {
+  font-size: 9pt;
+  margin-top: 0.25rem;
+  color: var(--muted);
+  font-family: system-ui, sans-serif;
+}
+
+.doc-title {
+  text-align: center;
+  margin: 1.1rem 0 0.35rem;
+  font-size: 12.5pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: underline;
+  letter-spacing: 0.03em;
+}
+.doc-no {
+  text-align: center;
+  font-size: 11pt;
+  margin-bottom: 1.1rem;
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: 140px 12px 1fr;
+  gap: 0.2rem 0.35rem;
+  font-size: 11pt;
+  margin-bottom: 1rem;
+}
+.meta-grid .k { font-weight: 600; }
+.meta-grid .s { text-align: center; }
+
+.para {
+  font-size: 11pt;
+  text-align: justify;
+  margin: 0.75rem 0;
+  text-indent: 1.25cm;
+}
+.para.no-indent { text-indent: 0; }
+
+table.data {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 10pt;
+  margin: 0.85rem 0 1rem;
+}
+table.data th, table.data td {
+  border: 1px solid var(--ink);
+  padding: 0.35rem 0.4rem;
+  vertical-align: top;
+}
+table.data th {
+  background: #f1f5f9;
+  font-weight: 700;
+  text-align: center;
+}
+table.data td.num, table.data th.num { text-align: right; font-variant-numeric: tabular-nums; }
+table.data td.c { text-align: center; }
+table.data tfoot td { font-weight: 700; background: #f8fafc; }
+
+.note {
+  font-size: 10pt;
+  margin: 0.5rem 0 1rem;
+}
+.note ol { margin: 0.25rem 0 0 1.2rem; padding: 0; }
+
+.ttd-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  font-size: 11pt;
+}
+.ttd {
+  text-align: center;
+}
+.ttd .jabatan { min-height: 2.4em; }
+.ttd .space { height: 72px; }
+.ttd .name {
+  font-weight: 700;
+  text-decoration: underline;
+}
+.ttd .nip { font-size: 10pt; }
+
+.badge {
+  display: inline-block;
+  font-family: system-ui, sans-serif;
+  font-size: 9pt;
+  padding: 0.15rem 0.45rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* Bukti page */
+.bukti-unit {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  margin: 0.85rem 0;
+  page-break-inside: avoid;
+}
+.bukti-unit h3 {
+  margin: 0 0 0.4rem;
+  font-size: 11.5pt;
+}
+.bukti-unit .sub {
+  font-size: 10pt;
+  color: var(--muted);
+  margin-bottom: 0.55rem;
+  font-family: system-ui, sans-serif;
+}
+.lampiran-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+.lampiran {
+  border: 1px dashed var(--line);
+  border-radius: 6px;
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 9pt;
+  color: var(--muted);
+  font-family: system-ui, sans-serif;
+  background: #f8fafc;
+  padding: 0.4rem;
+}
+.lampiran strong { display: block; color: var(--ink); margin-bottom: 0.15rem; }
+
+.nav-next {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+  font-family: system-ui, sans-serif;
+}
+.nav-next a {
+  display: inline-block;
+  padding: 0.55rem 1rem;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.nav-next a.secondary {
+  background: #fff;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+.footer-print {
+  margin-top: 1.25rem;
+  font-size: 8.5pt;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  padding-top: 0.4rem;
+  font-family: system-ui, sans-serif;
+}
+
+@media print {
+  body { background: #fff; }
+  .toolbar, .nav-next { display: none !important; }
+  .sheet-wrap { margin: 0; max-width: none; padding: 0; }
+  .sheet {
+    box-shadow: none;
+    padding: 12mm 12mm;
+    min-height: auto;
+  }
+  .bukti-unit { break-inside: avoid; }
+  a { color: inherit; text-decoration: none; }
+}
+
+@page {
+  size: A4;
+  margin: 12mm;
+}
